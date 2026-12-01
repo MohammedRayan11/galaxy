@@ -1,0 +1,239 @@
+<!DOCTYPE html><html lang="en"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover"><title>Galaxy Bicycles | RT Nagar, Bengaluru</title><meta name="description" content="Galaxy Bicycles, Dinnur Main Road, RT Nagar. Mountain, road, electric, folding and kids cycles. Rated 5.0 by 1,000+ riders. Open daily 9 AM to 10 PM."><meta name="theme-color" content="#14110b"><link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin><link href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:ital,wght@0,600;1,800&family=Hanken+Grotesk:wght@300;400;500&display=swap" rel="stylesheet">
+<style>
+:root{--k:#14110b;--iv:#faf7f2;--b2:#efe6d4;--ink:#2b2418;--mut:#7d725f;--g:#c9a24a;--g2:#f0d98c;--gg:linear-gradient(120deg,#b08a35,#f0d98c 45%,#c9a24a 70%,#f0d98c);--f:'Barlow Condensed',Impact,sans-serif;--s:'Hanken Grotesk',system-ui,sans-serif}
+*{box-sizing:border-box;margin:0;-webkit-tap-highlight-color:transparent}
+html{scroll-behavior:smooth;scroll-padding-top:70px}
+body{background:var(--iv);color:var(--ink);font:300 16px/1.65 var(--s);overflow-x:hidden}
+h1,h2,h3,h4{font-family:var(--f);font-weight:800;font-style:italic;text-transform:uppercase;line-height:.95}
+button{font-family:inherit}
+:focus-visible{outline:2px solid var(--g);outline-offset:3px}
+@keyframes spin{to{transform:rotate(360deg)}}
+@keyframes up{to{transform:none}}
+@keyframes mq{to{transform:translateX(-50%)}}
+@keyframes kb{to{transform:scale(1.02)}}
+@keyframes fi{to{opacity:1;transform:none}}
+@keyframes pu{from{box-shadow:0 0 0 0 rgba(201,162,74,.6)}to{box-shadow:0 0 0 22px transparent}}
+.w{padding:80px 20px;max-width:1180px;margin:auto}
+h2{font-size:clamp(42px,11vw,80px);margin-bottom:12px}
+.sub{color:var(--mut);max-width:520px}
+.btn{display:inline-flex;align-items:center;justify-content:center;padding:15px 34px;border:0;font:italic 800 19px var(--f);letter-spacing:.08em;text-transform:uppercase;cursor:pointer;color:var(--k);background:var(--gg) 0 0/200%;clip-path:polygon(14px 0,100% 0,calc(100% - 14px) 100%,0 100%);transition:.5s;text-decoration:none}
+.btn:hover{background-position:100% 0}.btn:active{transform:scale(.95)}
+.btn.o{background:var(--k);color:var(--g2)}.hero .btn.o{background:#fff;color:var(--k)}
+#ld{position:fixed;inset:0;z-index:200;background:var(--k);display:grid;place-content:center;justify-items:center;gap:14px;transition:opacity .9s}
+#ld b{font:italic 800 26px var(--f);letter-spacing:.2em;color:var(--g2)}.wh{animation:spin 1.1s linear infinite}
+#bar{position:fixed;top:0;left:0;height:3px;background:var(--gg);z-index:99;width:0}
+nav{position:fixed;inset:0 0 auto;z-index:50;display:flex;justify-content:space-between;align-items:center;padding:calc(env(safe-area-inset-top,0px) + 8px) 12px 8px;background:rgba(20,17,11,.8);color:#fff}
+.logo{font:italic 800 24px var(--f);letter-spacing:.07em;text-decoration:none;color:#fff;text-transform:uppercase}.logo i{color:var(--g);font-style:normal}
+.ic{background:none;border:0;cursor:pointer;position:relative;color:inherit;padding:8px;line-height:0}
+#cc{position:absolute;top:0;right:-2px;background:var(--g);color:var(--k);border-radius:99px;font:600 10px var(--s);min-width:17px;height:17px;display:grid;place-items:center;line-height:1}
+#mn{position:fixed;inset:0;z-index:45;background:var(--k);display:flex;flex-direction:column;justify-content:center;gap:4px;padding:30px;clip-path:circle(0 at 8% 4%);visibility:hidden;transition:clip-path .8s cubic-bezier(.7,0,.2,1),visibility 0s .8s}
+#mn.on{clip-path:circle(150% at 8% 4%);visibility:visible;transition:clip-path .8s cubic-bezier(.7,0,.2,1)}#mn a{font:italic 800 60px/1.1 var(--f);color:var(--g2);text-decoration:none;text-transform:uppercase}
+.hero{position:relative;min-height:100svh;display:flex;align-items:flex-end;background:var(--k);overflow:hidden;color:#fff}
+.hero picture{position:absolute;inset:0;display:block;will-change:transform}
+.hi,.hero video{position:absolute;inset:0;width:100%;height:100%;object-fit:cover}
+.hi{transform:scale(1.25);animation:kb 2.6s .5s cubic-bezier(.2,.8,.2,1) forwards}
+.hero video{opacity:0;transition:opacity 2s}.hero video.on{opacity:.6}
+.shade{position:absolute;inset:0;background:linear-gradient(180deg,rgba(20,17,11,.6),rgba(20,17,11,.05) 38%,rgba(20,17,11,.95))}
+.hc{position:relative;padding:0 20px 60px;max-width:1180px;margin:auto;width:100%}
+.chip{display:inline-block;padding:8px 16px;border:1px solid rgba(240,217,140,.55);border-radius:99px;font-size:13px;background:rgba(20,17,11,.45);opacity:0;transform:translateY(14px);animation:fi .8s 1.2s forwards}
+.hero h1{font-size:clamp(52px,17.5vw,170px);margin:16px 0 16px}
+.wd{display:inline-block;overflow:hidden;vertical-align:top;padding:0 .04em .06em 0}
+.wd i{display:inline-block;transform:translateY(115%);animation:up 1s cubic-bezier(.2,.8,.2,1) forwards;animation-delay:calc(var(--i)*.13s + 1s)}
+.ol i{color:transparent;-webkit-text-stroke:2px var(--g2)}
+.hc p{max-width:440px;color:rgba(255,255,255,.82)}.cta{display:flex;gap:12px;flex-wrap:wrap;margin-top:24px;opacity:0;transform:translateY(14px);animation:fi .8s 1.8s forwards}
+.bdg{position:absolute;top:calc(env(safe-area-inset-top,0px) + 76px);right:14px;width:104px;z-index:2;animation:spin 18s linear infinite}.bdg text{font:600 11px var(--s);fill:var(--g2)}
+.mq{background:var(--gg);color:var(--k);transform:rotate(-2deg) scale(1.06);margin:-14px 0 24px;position:relative;z-index:3;overflow:hidden;padding:12px 0;white-space:nowrap}
+.mq div{display:flex;width:max-content;gap:30px;animation:mq 26s linear infinite;font:italic 800 28px var(--f);text-transform:uppercase}
+.rv{opacity:0;transform:translateY(34px);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+.fl{display:flex;gap:10px;overflow-x:auto;padding:20px 0;scrollbar-width:none}
+.chp{flex:none;padding:9px 20px;border:1px solid var(--g);background:none;font:italic 800 17px var(--f);letter-spacing:.06em;text-transform:uppercase;cursor:pointer;color:var(--ink);clip-path:polygon(10px 0,100% 0,calc(100% - 10px) 100%,0 100%)}.chp.on{background:var(--k);color:var(--g2)}
+.gr{display:grid;grid-template-columns:1fr 1fr;gap:12px}@media(min-width:800px){.gr{grid-template-columns:repeat(4,1fr);gap:20px}}
+.gr>.rv:nth-child(2n){transition-delay:.1s}
+.cd{background:#fff;border-radius:4px 26px 4px 26px;overflow:hidden;cursor:pointer;box-shadow:0 18px 40px -22px rgba(60,40,10,.45);transition:transform .5s}.cd:hover{transform:translateY(-6px)}
+.ph{aspect-ratio:1;position:relative;overflow:hidden;background:linear-gradient(160deg,#f6efe0,#e6d8b8)}
+.ph img,.th img,.gt img{width:100%;height:100%;object-fit:cover;display:block;transition:transform .9s}
+.pn img{object-fit:contain;mix-blend-mode:multiply}.ph.pn img{padding:7%}.cd:hover .ph img{transform:scale(1.08)}
+.tg{position:absolute;top:10px;left:10px;z-index:1;font:italic 800 13px var(--f);letter-spacing:.08em;text-transform:uppercase;background:var(--k);color:var(--g2);padding:3px 10px}
+.pt{position:absolute;left:0;bottom:12px;z-index:1;background:var(--gg);color:var(--k);padding:3px 18px 3px 10px;font:italic 800 22px var(--f);clip-path:polygon(0 0,100% 0,calc(100% - 10px) 100%,0 100%)}
+.cb{padding:12px 12px 14px 14px;display:flex;justify-content:space-between;align-items:center;gap:8px}.cb h3{font-size:22px;line-height:1}.cb small{color:var(--mut);font-size:12px}
+.add{flex:none;width:42px;height:42px;border:0;background:var(--k);color:var(--g2);font-size:24px;cursor:pointer;clip-path:polygon(25% 0,100% 0,75% 100%,0 100%);transition:.3s}.add:active{transform:scale(.85)}
+.dk{background:repeating-linear-gradient(100deg,transparent 0 46px,rgba(201,162,74,.07) 46px 48px),var(--k);color:#fff}
+.sk{clip-path:polygon(0 34px,100% 0,100% calc(100% - 34px),0 100%);margin:-17px 0;padding:34px 0}
+.dk p{color:rgba(255,255,255,.75)}
+.sp{display:grid;gap:40px;align-items:center}@media(min-width:800px){.sp{grid-template-columns:1fr 1fr}}
+.im{position:relative;isolation:isolate}.im:before{content:"";position:absolute;inset:14px -10px -10px 14px;border:2px solid var(--g);z-index:-1}
+.im img{width:100%;display:block;clip-path:polygon(0 0,100% 0,100% 88%,88% 100%,0 100%)}
+.stt{display:flex;gap:28px;margin-top:28px}.stt b{display:block;font:italic 800 clamp(46px,12vw,68px)/1 var(--f);background:var(--gg);-webkit-background-clip:text;background-clip:text;color:transparent}.stt span{font-size:13px;color:#cbbf9f}
+.ga{display:grid;grid-template-columns:1fr 1fr;grid-auto-rows:44vw;gap:10px;grid-auto-flow:dense;margin-top:24px}@media(min-width:800px){.ga{grid-template-columns:repeat(4,1fr);grid-auto-rows:230px}}
+.gt{overflow:hidden;position:relative;cursor:pointer;background:linear-gradient(160deg,#f6efe0,#e6d8b8);clip-path:polygon(0 0,100% 0,100% calc(100% - 18px),calc(100% - 18px) 100%,0 100%)}.gt:hover img{transform:scale(1.08)}.gt.pn img{padding:6%}
+.s21{grid-column:span 2}.s12{grid-row:span 2}
+#lbx{position:fixed;inset:0;z-index:150;background:rgba(20,17,11,.93);display:grid;place-items:center;padding:20px;opacity:0;pointer-events:none;transition:.5s}#lbx.on{opacity:1;pointer-events:auto}#lbx img{max-width:94vw;max-height:84vh;display:block}
+.fm video{width:100%;margin-top:20px;aspect-ratio:16/9;object-fit:cover;background:#000}
+.bg2{background:var(--b2)}
+.rvw{display:flex;gap:16px;overflow-x:auto;scroll-snap-type:x mandatory;padding:20px 4px 30px;scrollbar-width:none}
+.rc{flex:none;width:min(320px,82vw);scroll-snap-align:center;background:#fff;padding:28px;border-radius:4px 26px 4px 26px;box-shadow:0 18px 40px -22px rgba(60,40,10,.45)}
+.rc p{font:italic 800 26px/1.1 var(--f);text-transform:uppercase;margin:8px 0 16px}.rc small{color:var(--mut)}.st{color:var(--g);letter-spacing:4px}
+.vs{display:grid;gap:22px;margin-top:24px}@media(min-width:800px){.vs{grid-template-columns:1fr 1.3fr}}
+.vc h3{font-size:34px;margin-bottom:8px}.vc p{margin-bottom:12px}.vc .btn{margin:4px 6px 4px 0}
+iframe{width:100%;height:100%;min-height:320px;border:0;filter:sepia(.35) saturate(.85)}
+footer{background:#0e0c07;color:var(--g2);text-align:center;padding:44px 22px calc(env(safe-area-inset-bottom,0px) + 40px);font-size:14px}footer b{display:block;font:italic 800 32px var(--f);letter-spacing:.12em;margin-bottom:6px}
+.wa{position:fixed;right:16px;bottom:calc(env(safe-area-inset-bottom,0px) + 16px);z-index:60;width:56px;height:56px;border-radius:50%;display:grid;place-items:center;background:var(--gg);font-size:26px;text-decoration:none;animation:pu 2.4s infinite}
+#ts{position:fixed;left:50%;bottom:calc(env(safe-area-inset-bottom,0px) + 84px);transform:translate(-50%,24px);background:var(--k);color:var(--g2);padding:12px 22px;opacity:0;transition:.5s;z-index:120;font-size:13px;white-space:nowrap;pointer-events:none}#ts.on{opacity:1;transform:translate(-50%,0)}
+#cv{position:fixed;inset:0;z-index:100;background:rgba(20,17,11,.55);opacity:0;pointer-events:none;transition:.4s}#cv.on{opacity:1;pointer-events:auto}
+#cr{position:absolute;right:0;top:0;bottom:0;width:min(420px,100%);background:var(--iv);transform:translateX(100%);transition:.6s cubic-bezier(.2,.8,.2,1);display:flex;flex-direction:column;padding:calc(env(safe-area-inset-top,0px) + 16px) 20px calc(env(safe-area-inset-bottom,0px) + 18px)}#cv.on #cr{transform:none}
+.chd{display:flex;justify-content:space-between;align-items:center}.chd h3{font-size:38px}
+#cl{flex:1;overflow:auto;margin:10px 0}.ci{display:grid;grid-template-columns:76px 1fr auto;gap:12px;align-items:center;padding:14px 0;border-bottom:1px solid rgba(201,162,74,.35)}.th{width:76px;height:76px;overflow:hidden;background:var(--b2)}.ci h4{font-size:22px}.ci small{color:var(--mut)}
+.em{text-align:center;color:var(--mut);padding:60px 0}
+.qt{display:inline-flex;align-items:center;gap:12px;border:1px solid var(--g);padding:2px 6px;margin-top:6px}.qt button{width:32px;height:32px;border:0;background:none;font-size:20px;cursor:pointer;color:var(--g)}
+.tot{display:flex;justify-content:space-between;font:italic 800 30px var(--f);margin-top:8px}.cf small{color:var(--mut);display:block;margin:2px 0 8px}
+#nm{width:100%;padding:14px 16px;border:1px solid var(--g);background:#fff;font:inherit;margin:8px 0 12px}.cf .btn{width:100%}
+body.pp #home,#prod{display:none}body.pp #prod{display:block}#prod{padding-top:56px}
+.bkl{color:var(--g);text-decoration:none;font-size:14px}
+.pgd{display:grid;gap:28px;margin:20px 0 60px}@media(min-width:800px){.pgd{grid-template-columns:1fr 1fr;align-items:center}}
+.big{border-radius:4px 40px 4px 40px}#prod h1{font-size:clamp(48px,13vw,92px);margin:8px 0}#prod p{color:var(--mut);margin:10px 0}
+.pp2{font:italic 800 40px var(--f);color:var(--g)}.pp2 small{font:300 13px var(--s);color:var(--mut)}
+.spl{list-style:none;padding:0;display:flex;flex-wrap:wrap;gap:8px;margin:14px 0}.spl li{border:1px solid var(--g);padding:5px 14px;font-size:13px}
+.ac{display:flex;gap:14px;align-items:center;flex-wrap:wrap;margin:22px 0 12px}
+@media(prefers-reduced-motion:reduce){*{animation-duration:.01s!important;animation-delay:0s!important;transition-duration:.01s!important}}
+
+/* ===== v2 galaxy upgrade ===== */
+:root{--r:#ff3d3d}
+@keyframes sh{to{background-position:-250% 0}}
+@keyframes fk{0%,18%,22%,60%,64%,100%{opacity:1}20%,62%{opacity:.35}}
+@keyframes ride{from{left:-16%}to{left:104%}}
+@keyframes dash{to{background-position:-52px 0}}
+@keyframes fl{to{transform:translate(6%,-8%) scale(1.15)}}
+.wl{animation:spin .7s linear infinite}
+#ld b{text-shadow:0 0 18px rgba(240,217,140,.7)}
+.logo{text-shadow:0 0 14px rgba(240,217,140,.5)}.logo svg{width:38px;height:24px;vertical-align:-4px;margin-right:8px;color:var(--g2)}.logo i{display:inline-block;animation:fk 4s infinite}
+#rd{position:fixed;top:3px;left:0;width:40px;color:var(--g2);z-index:99;pointer-events:none;filter:drop-shadow(0 0 6px var(--g))}#rd svg{display:block;width:100%;aspect-ratio:120/76}
+.tr{position:fixed;left:0;top:0;border-radius:50%;background:radial-gradient(var(--g2),var(--g) 55%,transparent 70%);pointer-events:none;z-index:300;mix-blend-mode:screen}
+.gx{position:relative;min-height:100svh;display:grid;place-items:center;overflow:hidden;color:#fff;text-align:center;margin:-24px 0 -20px;clip-path:polygon(0 0,100% 0,100% calc(100% - 40px),0 100%);background:radial-gradient(ellipse at 50% 40%,#2e2312,#14110b 58%,#07060a)}
+.gx:before,.gx:after{content:"";position:absolute;width:60vmax;height:60vmax;border-radius:50%;filter:blur(70px);opacity:.35;animation:fl 14s ease-in-out infinite alternate}
+.gx:before{left:-20vmax;top:-10vmax;background:radial-gradient(var(--g),transparent 65%)}.gx:after{right:-25vmax;bottom:-20vmax;background:radial-gradient(var(--r),transparent 65%);opacity:.22;animation-delay:-6s}
+#sf{position:absolute;inset:0;width:100%;height:100%}
+.gxc{position:relative;z-index:1;padding:120px 16px 140px;width:100%}
+.wm{font:italic 800 clamp(70px,23vw,330px)/.8 var(--f);display:grid;justify-items:center;letter-spacing:.01em}
+.wm span{display:block;will-change:transform}
+.wm .a{background:linear-gradient(100deg,#8a6a22 10%,#fff6cf 26%,#c9a24a 40%,#f0d98c 54%,#8a6a22 72%) 0 0/250% 100%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite;filter:drop-shadow(0 0 22px rgba(240,217,140,.4))}
+.wm .b{color:transparent;-webkit-text-stroke:2px var(--g2);filter:drop-shadow(0 0 12px rgba(240,217,140,.75));animation:fk 5s infinite}
+.ln{position:relative;width:min(1000px,94vw);height:clamp(54px,11vw,130px);margin:clamp(6px,2vw,20px) 0}
+.ln:before{content:"";position:absolute;left:0;right:0;bottom:3px;height:3px;background:repeating-linear-gradient(90deg,var(--r) 0 26px,transparent 26px 52px);animation:dash .6s linear infinite;opacity:.8}
+.ln svg{position:absolute;bottom:6px;height:100%;aspect-ratio:120/76;color:#fff;filter:drop-shadow(0 0 12px var(--g2));animation:ride 6.5s linear infinite}
+.gxc p{max-width:520px;margin:18px auto 28px;color:rgba(255,255,255,.82)}
+.tls{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:24px}@media(min-width:900px){.tls{grid-template-columns:repeat(4,1fr);gap:22px}}
+.tl{position:relative;display:block;aspect-ratio:4/5;overflow:hidden;text-decoration:none;color:var(--k);background:linear-gradient(160deg,#f6efe0,#e6d8b8);clip-path:polygon(0 0,100% 0,100% calc(100% - 22px),calc(100% - 22px) 100%,0 100%)}
+.tl img{position:absolute;inset:0;width:100%;height:100%;object-fit:cover;transition:transform .8s}.tl.pn img{object-fit:contain;mix-blend-mode:multiply;padding:18% 8% 10%}.tl:hover img{transform:scale(1.12) rotate(-3deg)}
+.tl h3{position:absolute;left:14px;top:12px;z-index:1;font-size:clamp(34px,4.6vw,58px)}.tl small{position:absolute;left:14px;bottom:12px;z-index:1;background:var(--k);color:var(--g2);padding:4px 12px}
+.tl:before{content:"";position:absolute;inset:0;z-index:1;background:linear-gradient(120deg,transparent 40%,rgba(255,255,255,.6) 50%,transparent 60%) -150% 0/250% 100%;transition:background-position .9s}.tl:hover:before{background-position:150% 0}
+.mq.r{transform:rotate(1.5deg) scale(1.06);background:var(--k);color:var(--g2);margin:34px 0 10px}.mq.r div{animation-direction:reverse;animation-duration:32s}
+.sv{display:grid;gap:14px;margin-top:28px}@media(min-width:700px){.sv{grid-template-columns:1fr 1fr}}@media(min-width:1100px){.sv{grid-template-columns:repeat(4,1fr);gap:24px}}
+.sc{background:#fff;padding:28px 26px 32px;border-radius:4px 26px 4px 26px;box-shadow:0 18px 40px -22px rgba(60,40,10,.45);transition:transform .25s}
+.ei{display:grid;place-items:center;width:62px;height:62px;background:var(--k);font-size:28px;clip-path:polygon(25% 0,100% 0,75% 100%,0 100%)}.sc h3{font-size:36px;margin:16px 0 8px}.sc p{font-size:15px;color:var(--mut)}
+.ps{display:grid;gap:34px;margin-top:44px;counter-reset:s}@media(min-width:900px){.ps{grid-template-columns:repeat(4,1fr);gap:28px}}
+.st2{position:relative;padding-top:28px;border-top:3px solid var(--g)}.st2:before{counter-increment:s;content:counter(s);position:absolute;top:-23px;left:0;width:44px;height:44px;display:grid;place-items:center;background:var(--k);color:var(--g2);font:italic 800 26px var(--f);border-radius:50%;box-shadow:0 0 0 6px var(--b2)}
+.st2 h3{font-size:32px;margin-bottom:8px}.st2 p{font-size:15px;color:var(--mut)}
+.fq{margin-top:26px;max-width:900px}.fq details{border-bottom:1px solid rgba(201,162,74,.5)}.fq summary{list-style:none;cursor:pointer;display:flex;justify-content:space-between;gap:16px;padding:20px 0;font:italic 800 clamp(24px,3.4vw,36px)/1.1 var(--f);text-transform:uppercase}.fq summary::-webkit-details-marker{display:none}
+.fq summary:after{content:"+";color:var(--g);font-size:1.3em;line-height:.8;transition:transform .4s}.fq details[open] summary:after{transform:rotate(135deg)}.fq details p{padding:0 0 20px;color:var(--mut);max-width:620px}
+.cb2{background:var(--gg) 0 0/200%;color:var(--k);text-align:center;padding:90px 20px 120px}.cb2 h2{margin-bottom:26px}.cb2 .btn{margin:6px}
+footer .fw{font-size:clamp(44px,14vw,230px);line-height:.9;letter-spacing:.02em;color:transparent;-webkit-text-stroke:1.5px var(--g);margin-bottom:20px;transition:color .5s}footer .fw:hover{color:var(--g)}
+@media(min-width:900px){body{font-size:19px}.w{max-width:1440px;padding:120px 48px}h2{font-size:clamp(64px,7.5vw,128px)}.hero h1{font-size:clamp(120px,15vw,260px)}.hc{max-width:1440px;padding:0 48px 90px}.hc p{max-width:560px;font-size:21px}.sub{max-width:640px;font-size:21px}.gr{gap:28px}.ga{grid-auto-rows:300px}.cb h3{font-size:28px}.btn{padding:19px 44px;font-size:22px}nav{padding-left:32px;padding-right:32px}.logo{font-size:30px}.rc{width:min(420px,40vw)}}
+@media(prefers-reduced-motion:reduce){.wl,.ln svg,.ln:before,.wm span,.gx:before,.gx:after,.logo i,.bdg,.mq div,.wh{animation:none!important}.tr{display:none}}
+</style></head>
+<body><svg width="0" height="0" style="position:absolute" aria-hidden="true"><symbol id="cy" viewBox="0 0 120 76"><g fill="none" stroke="currentColor" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"><g class="wl" style="transform-origin:24px 52px"><circle cx="24" cy="52" r="19"/><path d="M24 33v38M5 52h38" stroke-width="1.5"/></g><g class="wl" style="transform-origin:96px 52px"><circle cx="96" cy="52" r="19"/><path d="M96 33v38M77 52h38" stroke-width="1.5"/></g><path d="M24 52l22-26 38 2-32 24zM46 26l6 26M84 28l12 24M84 28l4-6M40 24h12"/><path d="M48 22l30-12 10 12M48 22l16 18-8 14"/></g><circle cx="86" cy="5" r="5" fill="currentColor"/></symbol></svg>
+<div id="ld"><svg class="wh" width="84" height="84" viewBox="-60 -60 120 120" fill="none" stroke="#c9a24a" stroke-width="3"><circle r="54"/><circle r="46" stroke-width="1"/><path d="M-46 0H46M0-46V46M-33-33L33 33M-33 33L33-33" stroke-width="1"/></svg><b>GALAXY ✦ BICYCLES</b></div><i id="bar"></i><div id="rd" aria-hidden="true"><svg><use href="#cy"/></svg></div>
+<nav><button class="ic" aria-label="Menu" onclick="mnu()"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M4 9h16M4 15h10"/></svg></button><a class="logo" href="#hero"><svg aria-hidden="true"><use href="#cy"/></svg>Galaxy<i> ✦ </i>Bicycles</a><button class="ic" aria-label="Cart" onclick="oc()"><svg width="26" height="26" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M5 8h14l-1 12H6zM9 8a3 3 0 016 0"/></svg><span id="cc">0</span></button></nav>
+<div id="mn"><a href="#products" onclick="mnu()">Cycles</a><a href="#about" onclick="mnu()">About</a><a href="#gallery" onclick="mnu()">Gallery</a><a href="#reviews" onclick="mnu()">Reviews</a><a href="#services" onclick="mnu()">Services</a><a href="#faq" onclick="mnu()">FAQ</a><a href="#visit" onclick="mnu()">Visit</a></div>
+<main id="home">
+<header class="hero" id="hero"><picture id="hp"><source media="(min-width:800px)" srcset="images/hero-w.jpg"><img class="hi" src="images/hero-m.jpg" alt="Rider on a mountain trail"></picture><video id="hv" muted loop playsinline></video><div class="shade"></div>
+<svg class="bdg" viewBox="0 0 120 120"><defs><path id="cp" d="M60 60m-46 0a46 46 0 1 1 92 0a46 46 0 1 1-92 0"/></defs><text><textPath href="#cp" textLength="285">OPEN DAILY 9 AM TO 10 PM ✦ RT NAGAR ✦ </textPath></text><circle cx="60" cy="60" r="27" fill="none" stroke="#c9a24a"/><path d="M60 46l4 9 10 1-8 7 3 10-9-5-9 5 3-10-8-7 10-1z" fill="#c9a24a"/></svg>
+<div class="hc"><span class="chip">★ 5.0 on Google, 1,000+ reviews</span><h1><span class="wd"><i style="--i:0">Built</i></span> <span class="wd"><i style="--i:1">for</i></span><br><span class="wd ol"><i style="--i:2">Every</i></span> <span class="wd ol"><i style="--i:3">Ride</i></span></h1><p>Mountain, road, electric, folding and kids cycles, with friendly advice and fair prices on Dinnur Main Road, RT Nagar.</p><div class="cta"><a class="btn" href="#products">Shop cycles</a><a class="btn o" href="#visit">Visit showroom</a></div></div></header>
+<div class="mq"><div id="mqt"><span>Mountain</span><span>✦</span><span>Road</span><span>✦</span><span>Electric</span><span>✦</span><span>Folding</span><span>✦</span><span>Kids</span><span>✦</span><span>City</span><span>✦</span></div></div>
+<section class="gx" id="galaxy"><canvas id="sf" aria-hidden="true"></canvas><div class="gxc"><h2 class="wm" aria-label="Galaxy Bicycles"><span class="a" aria-hidden="true">Galaxy</span><span class="ln" aria-hidden="true"><svg><use href="#cy"/></svg></span><span class="b" aria-hidden="true">Bicycles</span></h2><p>Cycles, accessories and spares under one roof, right here on Dinnur Main Road.</p><a class="btn" href="#products">See the lineup</a></div></section>
+<section class="w" id="pick"><div class="rv"><h2>Pick your ride</h2><p class="sub">Tap a type to see every cycle in it.</p></div><div class="tls" id="tls"></div></section>
+<section class="w" id="products"><div class="rv"><h2>The lineup</h2><p class="sub">Add cycles to your cart, then send the list to us on WhatsApp for availability and the final price.</p></div><div class="fl" id="fl"></div><div class="gr" id="gr"></div></section>
+<section class="dk sk" id="about"><div class="w sp"><div class="im rv"><img src="images/women.jpg" alt="Two riders on a country road" loading="lazy"></div><div class="rv"><h2>Ride with people who know cycles</h2><p>Whether it is a first cycle for your child, a daily commuter or a trail machine, our team helps you pick the right one. Branded cycles, accessories and repairs, all under one roof.</p><div class="stt"><div><b data-n="1000" data-x="+">0</b><span>Google reviews</span></div><div><b data-n="5" data-d="1">0</b><span>Star rating</span></div><div><b data-n="7">0</b><span>Days a week</span></div></div></div></div></section>
+<div class="mq r"><div id="mq2"><span>Ride loud</span><span>✦</span><span>Ride far</span><span>✦</span><span>Ride Galaxy</span><span>✦</span></div></div>
+<section class="w" id="services"><div class="rv"><h2>Everything for the ride</h2><p class="sub">Cycles, accessories, spares and repairs, all under one roof.</p></div><div class="sv"><div class="sc rv"><span class="ei">🚲</span><h3>Cycles</h3><p>Branded cycles in every style, for every rider and every budget.</p></div><div class="sc rv"><span class="ei">🪖</span><h3>Accessories</h3><p>Riding gear and add-ons to go with your new cycle.</p></div><div class="sc rv"><span class="ei">⚙️</span><h3>Spares</h3><p>Spare parts to keep your cycle rolling smoothly.</p></div><div class="sc rv"><span class="ei">🔧</span><h3>Repairs</h3><p>Bring your cycle in and ride out with it running right.</p></div></div></section>
+<section class="bg2"><div class="w" id="how"><div class="rv"><h2>How it works</h2></div><div class="ps"><div class="st2 rv"><h3>Browse</h3><p>Look through the lineup and add the cycles you like to your cart.</p></div><div class="st2 rv"><h3>Send</h3><p>Send your list to us on WhatsApp in one tap.</p></div><div class="st2 rv"><h3>Confirm</h3><p>We reply with availability and the final price.</p></div><div class="st2 rv"><h3>Ride</h3><p>Visit the showroom on Dinnur Main Road and roll out.</p></div></div></div></section>
+<section class="w fm" id="film" hidden><h2>Step inside</h2><video id="tv" controls playsinline preload="metadata"></video></section>
+<section class="w" id="gallery"><div class="rv"><h2>Gallery</h2><p class="sub">Tap any photo to see it larger.</p></div><div class="ga" id="ga"></div></section>
+<section class="bg2"><div class="w" id="reviews"><div class="rv"><h2>Rated 5.0 by over a thousand riders</h2><p class="sub">What customers say about us on Google.</p></div><div class="rvw" id="rvw"></div></div></section>
+<section class="w" id="faq"><div class="rv"><h2>Good to know</h2></div><div class="fq rv"><details><summary>When are you open?</summary><p>Every day of the week, 9 AM to 10 PM.</p></details><details><summary>Where is the showroom?</summary><p>Building No 21, Dinnur Main Road, opposite Nandini Mother Dairy, RT Nagar, Bengaluru 560032.</p></details><details><summary>Are the prices final?</summary><p>Prices on this site are approximate. We confirm availability and the final price with you on WhatsApp.</p></details><details><summary>How do I ask about a cycle?</summary><p>Add cycles to your cart, tap Send enquiry on WhatsApp, and we will get back to you.</p></details><details><summary>Do you repair cycles?</summary><p>Yes. Cycles, accessories, spares and repairs are all under one roof.</p></details></div></section>
+<section class="cb2"><h2 class="rv">Your next ride starts here</h2><a class="btn o" href="https://wa.me/919741150812?text=Hi%20Galaxy%20Bicycles" target="_blank" rel="noopener">Chat on WhatsApp</a><a class="btn o" href="tel:+919741150812">Call us</a></section>
+<section class="dk sk" id="visit"><div class="w"><div class="rv"><h2>Come ride with us</h2></div><div class="vs"><div class="vc rv"><h3>Galaxy Bicycles</h3><p>Building No 21, Dinnur Main Road, opposite Nandini Mother Dairy, RT Nagar, Bengaluru 560032</p><p>Open every day, 9 AM to 10 PM</p><a class="btn" href="tel:+919741150812">Call us</a><a class="btn o" style="background:#fff;color:var(--k)" href="https://www.google.com/maps/search/?api=1&query=Galaxy+Bicycles+Dinnur+Main+Road+RT+Nagar+Bengaluru" target="_blank" rel="noopener">Directions</a></div><iframe class="rv" loading="lazy" title="Map" src="https://maps.google.com/maps?q=Galaxy+Bicycles+Dinnur+RT+Nagar+Bengaluru&z=15&output=embed"></iframe></div></div></section>
+<footer><b class="fw">GALAXY BICYCLES</b>Dinnur Main Road, RT Nagar, Bengaluru<br>+91 97411 50812</footer>
+</main>
+<div id="prod"></div>
+<a class="wa" href="https://wa.me/919741150812?text=Hi%20Galaxy%20Bicycles" target="_blank" rel="noopener" aria-label="WhatsApp">💬</a>
+<div id="cv" onclick="if(event.target==this)oc()"><div id="cr"><div class="chd"><h3>Your cart</h3><button class="ic" aria-label="Close" onclick="oc()"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round"><path d="M6 6l12 12M18 6L6 18"/></svg></button></div><div id="cl"></div><div class="cf"><div class="tot"><span>Estimated total</span><span id="tt">₹0</span></div><small>Final price and availability are confirmed on WhatsApp.</small><input id="nm" placeholder="Your name (optional)" autocomplete="name"><button class="btn" onclick="send()">Send enquiry on WhatsApp</button></div></div></div>
+<div id="lbx" onclick="this.classList.remove('on')"></div><div id="ts"></div>
+<script>
+const $=i=>document.getElementById(i),Q=s=>document.querySelectorAll(s),WA='919741150812',R=n=>'₹'+n.toLocaleString('en-IN');
+/* Placeholder catalogue: replace names, prices, specs. Photos live in /images. pn=1 means white-background product shot. */
+const P=[
+['silver','Silver Alloy MTB','Mountain',18999,'Hot pick','silver.jpg',1,'Alloy-wheel mountain bike with front suspension and disc brakes, ready for roads and rough patches alike.',['Front suspension','Disc brakes','Alloy wheels','Geared']],
+['blush','Blush Junior','Kids',7999,'For kids','blush.jpg',1,'A light, easy-to-ride first cycle with a chain guard and reflectors for safe, confident riding.',['Kids size','Chain guard','Reflectors','Easy brakes']],
+['ember','Black Ember MTB','Mountain',21999,'Bestseller','ember.jpg',1,'Bold black and orange mountain bike with front suspension and a geared drivetrain for fast, fun rides.',['Front suspension','Disc brake','Geared','Reflectors']],
+['volt','Forest Electric MTB','Electric',44999,'New','volt.jpg',1,'Electric assist with a down-tube battery, so hills and long commutes feel effortless.',['Electric assist','Disc brakes','Front suspension','Knobby tyres']],
+['racer','Violet Road Racer','Road',54999,'Fast','racer.jpg',0,'A sleek road bike with drop handlebars and disc brakes, built for speed on tarmac.',['Drop bars','Disc brakes','Road tyres','Light frame']],
+['city','White City Cruiser','City',12999,'Comfort','city.jpg',1,'A clean, comfortable everyday ride with mudguards and a kickstand for errands and commutes.',['Mudguards','Kickstand','Comfort seat','Wide tyres']],
+['fold','Blue Fold MTB','Folding',17999,'Compact','fold.jpg',1,'A folding mountain bike with dual suspension and disc brakes that is easy to store.',['Folding frame','Dual suspension','Disc brakes','Alloy wheels']],
+['fat','Green Fat Bike','Sports',33999,'Trail ready','fat.jpg',0,'Oversized tyres and serious grip for sand, gravel and trails.',['Fat tyres','Disc brakes','Trail ready','Alloy frame']]
+].map(a=>({id:a[0],n:a[1],c:a[2],p:a[3],t:a[4],i:'images/'+a[5],pn:a[6],d:a[7],s:a[8]}));
+const G=[['fat.jpg','s21'],['racer.jpg','s12'],['poster.jpg','s12'],['women.jpg','s21'],['sunrise.jpg','s21'],['ember.jpg','',1],['fold.jpg','',1],['silver.jpg','',1],['volt.jpg','',1],['blush.jpg','',1],['city.jpg','',1]];
+const RV=[['Nice showroom, good and friendly staff and budget price.','Sadiq Pasha'],['Wonderful service, value for money and kind cooperation with customers.','Syed Afshan'],['Good collection, good customer support and fair price.','Md Ibahim Seikh']];
+const g=id=>P.find(p=>p.id==id);
+const card=p=>`<div class="cd rv" onclick="location.hash='#/p/${p.id}'"><div class="ph${p.pn?' pn':''}"><span class="tg">${p.c}</span><img src="${p.i}" alt="${p.n}" loading="lazy" decoding="async"><b class="pt">${R(p.p)}</b></div><div class="cb"><div><h3>${p.n}</h3><small>${p.t}</small></div><button class="add" aria-label="Add ${p.n} to cart" onclick="event.stopPropagation();add('${p.id}')">+</button></div></div>`;
+let C=[],cur,tm;try{C=JSON.parse(localStorage.gc||'[]')}catch(e){}
+const sv=()=>{try{localStorage.gc=JSON.stringify(C)}catch(e){}};
+const toast=m=>{const t=$('ts');t.textContent=m;t.classList.add('on');clearTimeout(tm);tm=setTimeout(()=>t.classList.remove('on'),2200)};
+const oc=()=>$('cv').classList.toggle('on'),mnu=()=>$('mn').classList.toggle('on');
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}}),{threshold:.1});
+const rv=()=>Q('.rv:not(.in)').forEach(e=>io.observe(e));
+function add(id,q=1){const x=C.find(i=>i.id==id);x?x.q+=q:C.push({id,q});sv();rc();toast(g(id).n+' added to your cart')}
+function qty(k,d){C[k].q+=d;if(C[k].q<1)C.splice(k,1);sv();rc()}
+function rc(){$('cc').textContent=C.reduce((a,i)=>a+i.q,0);$('cl').innerHTML=C.length?C.map((i,k)=>{const p=g(i.id);return`<div class="ci"><div class="th${p.pn?' pn':''}"><img src="${p.i}" alt=""></div><div><h4>${p.n}</h4><small>${R(p.p)}</small><br><div class="qt"><button onclick="qty(${k},-1)">−</button><span>${i.q}</span><button onclick="qty(${k},1)">+</button></div></div><button class="ic" aria-label="Remove" onclick="qty(${k},-99)">✕</button></div>`}).join(''):'<p class="em">Your cart is empty.<br>Pick a cycle you love and add it here.</p>';$('tt').textContent=R(C.reduce((a,i)=>a+g(i.id).p*i.q,0))}
+function send(){if(!C.length)return toast('Add a cycle to your cart first');const n=$('nm').value.trim();const m='Hello Galaxy Bicycles,\nI would like to enquire about:\n\n'+C.map((i,k)=>`${k+1}. ${g(i.id).n} x ${i.q}, ${R(g(i.id).p*i.q)}`).join('\n')+'\n\nEstimated total: '+$('tt').textContent+(n?'\nName: '+n:'')+'\n\nPlease confirm availability and the final price.';open('https://wa.me/'+WA+'?text='+encodeURIComponent(m),'_blank')}
+function flt(c,b){Q('.chp').forEach(x=>x.classList.remove('on'));b.classList.add('on');$('gr').innerHTML=P.filter(p=>c=='All'||p.c==c).map(card).join('');rv()}
+const pq=d=>{const e=$('pqn');e.textContent=Math.max(1,+e.textContent+d)};
+function pv(id){const p=g(id);if(!p){location.hash='#products';return}cur=p;
+$('prod').innerHTML=`<div class="w"><a class="bkl" href="#products">‹ All cycles</a><div class="pgd"><div class="ph big${p.pn?' pn':''}"><img src="${p.i}" alt="${p.n}"></div><div><span class="tg" style="position:static;display:inline-block">${p.c}</span><h1>${p.n}</h1><div class="pp2">${R(p.p)} <small>approx. price</small></div><p>${p.d}</p><ul class="spl">${p.s.map(s=>`<li>${s}</li>`).join('')}</ul><div class="ac"><div class="qt"><button onclick="pq(-1)">−</button><span id="pqn">1</span><button onclick="pq(1)">+</button></div><button class="btn" onclick="add('${p.id}',+$('pqn').textContent)">Add to cart</button></div><a class="btn o" target="_blank" rel="noopener" href="https://wa.me/${WA}?text=${encodeURIComponent('Hello Galaxy Bicycles, I am interested in the '+p.n+' ('+R(p.p)+'). Is it available?')}">Ask about this cycle</a></div></div><h2>You may also like</h2><div class="gr" style="margin-top:20px">${P.filter(x=>x.id!=p.id).slice(0,4).map(card).join('')}</div></div>`;rv()}
+function route(){const m=location.hash.match(/^#\/p\/(\w+)/);document.body.classList.toggle('pp',!!m);if(m){pv(m[1]);scrollTo(0,0)}else{const e=$(location.hash.slice(1));if(e)e.scrollIntoView()}}
+const lbo=k=>{$('lbx').innerHTML=`<img src="images/${G[k][0]}" alt="">`;$('lbx').classList.add('on')};
+$('mqt').innerHTML+=$('mqt').innerHTML;
+$('fl').innerHTML=['All',...new Set(P.map(p=>p.c))].map((c,i)=>`<button class="chp${i?'':' on'}" onclick="flt('${c}',this)">${c}</button>`).join('');
+$('gr').innerHTML=P.map(card).join('');
+$('ga').innerHTML=G.map((x,k)=>`<div class="gt ${x[1]}${x[2]?' pn':''} rv" onclick="lbo(${k})"><img src="images/${x[0]}" alt="Galaxy Bicycles gallery photo" loading="lazy" decoding="async"></div>`).join('');
+$('rvw').innerHTML=RV.map(r=>`<div class="rc"><div class="st">★★★★★</div><p>${r[0]}</p><small>${r[1]}, Google review</small></div>`).join('');
+const co=new IntersectionObserver(es=>es.forEach(e=>{if(!e.isIntersecting)return;co.unobserve(e.target);const el=e.target,t=+el.dataset.n,d=+el.dataset.d||0,s=performance.now();(function f(n){const q=Math.min((n-s)/1600,1);el.textContent=(t*(1-(1-q)**3)).toFixed(d)+(q==1?el.dataset.x||'':'');q<1&&requestAnimationFrame(f)})(s)}),{threshold:.6});
+Q('[data-n]').forEach(e=>co.observe(e));
+addEventListener('hashchange',route);
+addEventListener('scroll',()=>{const y=scrollY;$('bar').style.width=y/Math.max(1,document.documentElement.scrollHeight-innerHeight)*100+'%';if(y<innerHeight*1.2)$('hp').style.transform='translate3d(0,'+y*.3+'px,0)'},{passive:true});
+/* Optional videos: put hero.mp4 (background) and tour.mp4 (showroom film) next to index.html. They appear automatically. */
+const hv=$('hv');hv.oncanplay=()=>{hv.classList.add('on');hv.play()};hv.src='hero.mp4';
+fetch('tour.mp4',{method:'HEAD'}).then(r=>{if(r.ok){$('film').hidden=false;$('tv').src='tour.mp4'}}).catch(()=>{});
+rc();route();rv();
+setTimeout(()=>{$('ld').style.opacity=0;$('ld').style.pointerEvents='none'},1300);setTimeout(()=>$('ld').remove(),2300);
+
+/* ===== v2 effects ===== */
+const pk=c=>{const b=[...Q('.chp')].find(x=>x.textContent==c);b&&b.click()};
+$('tls').innerHTML=[...new Set(P.map(p=>p.c))].map(c=>{const p=P.find(x=>x.c==c),n=P.filter(x=>x.c==c).length;return`<a class="tl${p.pn?' pn':''} rv" href="#products" onclick="pk('${c}')"><img src="${p.i}" alt="" loading="lazy"><h3>${c}</h3><small>${n} ${n>1?'cycles':'cycle'}</small></a>`}).join('');
+$('mq2').innerHTML+=$('mq2').innerHTML;
+(()=>{const c=$('sf'),x=c.getContext('2d'),rm=matchMedia('(prefers-reduced-motion:reduce)').matches;let W,H,S,v=0,ly=scrollY,mx=0,my=0,on=1;x.lineCap='round';
+const nw=s=>{s.x=(Math.random()-.5)*W;s.y=(Math.random()-.5)*H;s.z=W;s.g=Math.random()<.3;return s};
+const rs=()=>{W=c.width=c.offsetWidth;H=c.height=c.offsetHeight;S=Array.from({length:W>700?280:130},()=>{const s=nw({});s.z=Math.random()*W;return s})};
+rs();addEventListener('resize',rs);new IntersectionObserver(e=>on=e[0].isIntersecting).observe(c);
+addEventListener('pointermove',e=>{mx=(e.clientX/innerWidth-.5)*80;my=(e.clientY/innerHeight-.5)*50});
+(function f(){requestAnimationFrame(f);if(!on)return;const y=scrollY;v+=(Math.min(Math.abs(y-ly),70)-v)*.12;ly=y;x.clearRect(0,0,W,H);
+for(const s of S){const z0=s.z;if(!rm)s.z-=1.2+v*.9;if(s.z<2){nw(s);continue}
+const k=W/s.z,k0=W/z0;x.strokeStyle=s.g?'#f0d98c':'#fff';x.lineWidth=Math.min(3.2,k*.9);x.beginPath();x.moveTo(W/2+s.x*k0+mx*k0*.3,H/2+s.y*k0+my*k0*.3);x.lineTo(W/2+s.x*k+mx*k*.3,H/2+s.y*k+my*k*.3);x.stroke()}})()})();
+addEventListener('scroll',()=>{const p=scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight);$('rd').style.transform='translateX('+p*(innerWidth-40)+'px)';
+const r=$('galaxy').getBoundingClientRect(),t=Math.max(-1,Math.min(1,r.top/innerHeight));$('galaxy').querySelector('.a').style.transform='translateX('+t*-16+'vw)';$('galaxy').querySelector('.b').style.transform='translateX('+t*16+'vw)'},{passive:true});
+if(matchMedia('(pointer:fine)').matches&&!matchMedia('(prefers-reduced-motion:reduce)').matches){let px=-50,py=-50;const T=Array.from({length:14},(_,i)=>{const d=document.createElement('i'),s=14-i;d.className='tr';d.style.cssText=`opacity:${1-i/14};width:${s}px;height:${s}px`;document.body.append(d);return{d,x:px,y:py}});
+addEventListener('pointermove',e=>{px=e.clientX;py=e.clientY});(function f(){let X=px,Y=py;for(const t of T){t.x+=(X-t.x)*.35;t.y+=(Y-t.y)*.35;t.d.style.transform=`translate(${t.x}px,${t.y}px) translate(-50%,-50%)`;X=t.x;Y=t.y}requestAnimationFrame(f)})()}
+const TL='.cd,.tl,.rc,.sc',tc=e=>e.target.closest&&e.target.closest(TL);
+document.addEventListener('pointermove',e=>{const c=tc(e);if(!c||e.pointerType!='mouse')return;const r=c.getBoundingClientRect(),a=(e.clientX-r.left)/r.width-.5,b=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(700px) rotateY(${a*14}deg) rotateX(${-b*14}deg) translateY(-6px)`});
+document.addEventListener('pointerleave',e=>{if(e.target.matches&&e.target.matches(TL))e.target.style.transform=''},true);
+rv();
+</script></body></html>
